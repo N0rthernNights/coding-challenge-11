@@ -1,0 +1,196 @@
+/* Visual Direction & Color Palette */
+body {
+    background-color: #07070c;
+
+    background-image: url("Untitled_Artwork.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;    
+
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1rem; 
+    line-height: 1.5; /* Typography & Hierarchy */
+}
+
+section,
+.about-shop,
+.showcase-grid-section,
+.product-card,
+.copyright-banner,
+footer {
+    background-color: rgba(15, 17, 28, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+p {
+    color: #cbd5e1;
+}
+.shop-now button, .cart-button button, .subscribe-button  button {
+    background-color: #6d5dfc;
+}
+.shop-now button:hover, .cart-button button:hover, .subscribe-button button:hover {
+    background-color: #e11d63;
+}
+button:focus-visible {
+    outline: 2px solid #22d3ee; outline-offset: 2px;
+}
+
+/* Typography & Hierarchy */
+
+
+h2, h3 {
+    font-weight: bolder;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+h3 {
+   font-size: 1.25rem; 
+}
+
+button {
+    font: inherit;
+    font-size: 1.3rem;
+}
+
+/* Section-by-Section Layout Plan */
+
+header {
+    display: flex; flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center; justify-content: space-between; 
+    gap: 1rem;
+}
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin: 0; padding: 0;
+}
+
+.explore-channel, .shop-now {
+    display: flex; flex-direction: column;
+    align-items: center;
+}
+
+.showcase-items {
+    display: flex;
+    flex-direction: row; flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+}
+.showcase-items img {
+    width: 350px;
+}
+
+.grid-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+
+}
+.grid-products {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+img {
+    max-width: 100%; height: auto;
+}
+.featured-large img {
+    width: 100%; height: 100%; object-fit: cover;
+}
+
+.product-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+.product-card {
+    padding: 1.25rem;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.news h2, .news p, .products h2, .products p {
+    text-align: center;
+}
+.news form {
+    display: flex;
+    gap: 1.15rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.about-shop {
+    text-align: center;
+    letter-spacing: 0.06rem;
+    line-height: 1.6;
+}
+
+footer {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 2rem;
+}
+footer .logo-banner {
+    margin-right: auto;
+}
+.row {
+    display: flex;
+    margin-right: auto;
+    gap: 2rem;
+}
+.column {
+    display: flex;
+    flex-direction: column;
+}
+footer nav ul {
+    list-style-type: none;
+    gap: 1rem;
+    margin: 0; padding: 0;
+
+    display: flex;
+    flex-direction: column;
+
+}
+li {
+    display: block;
+}
+.copyright-banner {
+    text-align: center;
+    padding: 1rem;
+
+}
+
+/* Section 4: Responsiveness & Polish */
+
+* { 
+    box-sizing: border-box; 
+}
+
+@media (max-width: 768px) {
+    .grid-images, .grid-products, .product-items, .row, .showcase-items,
+    header, footer {
+        display: block;
+        padding: 1rem;
+    }
+    header nav ul, footer nav ul {
+        display: flex;
+        flex-direction: row; flex-wrap: wrap;
+        justify-content: space-evenly;
+        padding: 1rem;
+
+        list-style-type: none;
+        gap: 1rem;
+        margin: 0; padding: 0;
+
+    }
+
+}
